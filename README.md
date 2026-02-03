@@ -20,12 +20,6 @@ Key modules include Python, Java, C programming, AI, Databases, Software Enginee
 Algorithms, and Information Security.  
 Activities: Women in STEM Society • Student Ambassador  
 
-## 🧩 Experience (Summary)
-- Supervisor & Acting Assistant Manager at Virgin Media O2, supporting team performance  
-  and delivering great customer experiences  
-- Student Ambassador representing the university at events and supporting student engagement  
-- Assistant at SelfTalk Space, contributing to documentation, data organisation, 
-  and project coordination  
 
 ## 🚀 What I’m Currently Working On
 - Developing my **Final Year Project** (in progress)  
